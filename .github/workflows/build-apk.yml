@@ -506,6 +506,7 @@ jobs:
           B64
           tar -xJf proj.txz
           rm proj.txz
+          if [ -f override/index.b64 ]; then base64 -d override/index.b64 | xz -d > app/src/main/assets/index.html; echo 'Using updated app page'; fi
           ls -R app/src/main | head -40
       - uses: actions/setup-java@v4
         with:
