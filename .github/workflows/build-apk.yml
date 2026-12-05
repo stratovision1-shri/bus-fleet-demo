@@ -1,5 +1,4 @@
-test-line-1
-  test-line-2name: Build demo APK
+name: Build demo APK
 on:
   push:
   workflow_dispatch:
